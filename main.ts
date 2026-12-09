@@ -10,6 +10,8 @@
 // human, moves the goalposts; (4) it lands on the first reading, the
 // reversal arriving at "instead of you"; (5) 111 characters, tight, with
 // the punch as the last three words and nothing tacked on after it.
+// One scene, one machine, one escalation: the work was done, the
+// laptop undid the delivery, and the blame lands on the update.
 
 import { writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
